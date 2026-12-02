@@ -1,0 +1,17 @@
+# Visual Studio local state
+/.vs/
+*.vcxproj.user
+
+# Visual C++ build output
+/Debug/
+/Release/
+/x64/
+/x86/
+/gameee_minessss/Debug/
+/gameee_minessss/Release/
+/gameee_minessss/x64/
+/gameee_minessss/x86/
+
+# Resource editor and compiler temporary files
+*.aps
+/gameee_minessss/RCa15160
